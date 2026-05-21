@@ -1,0 +1,6 @@
+{
+  "name": "IronSync Gym Tracker",
+  "description": "Aplicativo de treino com calendário de presença, cronômetro, galeria de fotos de evolução, ranking do time e conquistas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
